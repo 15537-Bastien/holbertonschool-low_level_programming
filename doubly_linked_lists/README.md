@@ -26,4 +26,19 @@ d'une liste doublement chaînée.
 - Initialisation des membres n, prev et next.
 - Mise à jour des liens dans les deux sens.
 - Modification de la tête de liste.
-- Retour de l'adresse du nouveau nœud ou NULL en cas d'échec.
+- Retour de l'adresse du nouveau nœud ou NULL en cas d'échec
+
+### Task 3 - Add node at the end
+
+Fichier : 3-add_dnodeint_end.c
+
+Cette fonction ajoute un nouveau noeud à la fin
+d'une liste doublement chaînée.
+
+- Allocation dynamique du nouveau noeud.
+- Vérification des erreurs d'allocation.
+- Gestion du cas d'une liste vide.
+- Parcours jusqu'au dernier noeud.
+- Mise à jour des liens next et prev.
+- Retour de l'adresse du nouveau noeud ou NULL
+  en cas d'échec.
