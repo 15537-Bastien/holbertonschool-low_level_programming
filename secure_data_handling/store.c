@@ -104,14 +104,16 @@ void store_destroy(store_t *st)
 		return;
 
 	cur = st->head;
-	while (cur) {
+	st->head = NULL;
+
+while (cur) {
 		next = cur->next;
 
-		session_destroy(cur->sess);
+		if (cur->sess)
+			session_destroy(cur->sess);
 
 		free(cur);
 
-		cur = next;
+cur = next;
 	}
-	st->head = NULL;
 }
